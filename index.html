@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITF Simple Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>ITF Website</h1>
+        <p>Week 14</p>
+        <p>68070161</p>
+    </nav>
+
+    <div class="container">
+        <header class="header">
+    <div class="header-left">
+        <img src="image.png" alt="logo" class="logo">
+        <div>
+            <h2>♡.﹀﹀ITF Simple Bank﹀﹀.♡</h2>
+            <p>﹀﹀Welcome to my first HTML + CSS + JS website!﹀﹀</p>
+        </div>
+    </div>
+</header>
+
+        <textarea id="log" rows="5" cols="80" readonly>
+1, Current account balance: 1000, Current cash balance: 1000
+        </textarea>
+
+        <div class="main-grid">
+            <!-- Left Panel -->
+            <div class="account-overview">
+                <h3>Account Overview</h3>
+
+                <div class="account-info">
+                    <img src="pic.jpg" alt="user" width="80">
+                    <p><b>Name:</b> Lathaphon Asasenee<br>
+                    <b>Type:</b> Savings Account</p>
+                </div>
+
+                <div class="balance-info">
+                    <p><b>Current account balance:</b></p>
+                    <input type="number" id="accountBalance" value="1000">
+                    <p><b>Current cash balance:</b></p>
+                    <input type="number" id="cashBalance" value="1000">
+                    <button onclick="changeBalance()">Change</button>
+                </div>
+
+                <div class="bank-operation">
+                    <h4>Bank Operation</h4>
+                    <select id="operation">
+                        <option value="deposit">Deposit</option>
+                        <option value="withdraw">Withdraw</option>
+                    </select>
+                    <input type="number" id="amount" placeholder="Amount">
+                    <button onclick="proceed()">Proceed</button>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="financial-tools">
+                <h3>Financial Tools</h3>
+
+                <div class="currency-converter">
+                    <h4>Currency Converter</h4>
+                    <p>Input balance:</p>
+                    <input type="number" id="inputBalance" value="0">
+                    <p>Output balance:</p>
+                    <input type="number" id="outputBalance" value="0" readonly>
+                    <p>Input currency:</p>
+                    <select id="currency">
+                        <option value="USD">USD</option>
+                        <option value="THB">THB</option>
+                    </select>
+                    <button onclick="convert()">Convert</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
